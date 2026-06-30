@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    
+ 
+    
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Arcyn Rai 💕</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+.scroll-more{
+    text-align:center;
+    margin:20px 0;
+}
+
+.scroll-btn{
+    background:#ff4b6e;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.scroll-btn:hover{
+    transform:scale(1.05);
+}
+
+.mirror-section{
+    padding:80px 20px;
+    text-align:center;
+    background:linear-gradient(135deg,#ffe4ec,#ffd1dc);
+}
+
+#mirror{
+    width:320px;
+    max-width:90%;
+    aspect-ratio:3/4;
+    border:8px solid #ff4b6e;
+    border-radius:25px;
+    background:black;
+    transform:scaleX(-1);
+    object-fit:cover;
+    box-shadow:0 15px 40px rgba(0,0,0,.3);
+}
+
+#loader{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+    transition:opacity 1s ease, visibility 1s ease;
+}
+
+.loader-content{
+    text-align:center;
+    color:white;
+}
+
+.spinner{
+    font-size:80px;
+    animation:spin 2s linear infinite;
+}
+
+.loader-content h2{
+    margin-top:20px;
+    font-size:32px;
+}
+
+.loader-content p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+@keyframes spin{
+    0%{transform:rotate(0deg);}
+    100%{transform:rotate(360deg);}
+}
+
+.loader-hide{
+    opacity:0;
+    visibility:hidden;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    background:#fff7fa;
+}
+
+.particles{
+    position:fixed;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    z-index:0;
+}
+
+.particle{
+    position:absolute;
+    font-size:20px;
+    animation:float 8s infinite linear;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    100%{
+        transform:translateY(-100px);
+        opacity:1;
+    }
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content{
+    z-index:2;
+}
+
+.title{
+    font-size:4rem;
+    font-family:'Dancing Script',cursive;
+    color:white;
+    animation:fade 2s ease forwards;
+    opacity:0;
+}
+
+.subtitle{
+    color:white;
+    margin-top:15px;
+    font-size:1.3rem;
+}
+
+.btn{
+    margin-top:35px;
+    padding:15px 30px;
+    border:none;
+    border-radius:50px;
+    background:#ff4b6e;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+.gallery{
+    padding:80px 20px;
+}
+
+.heading{
+    text-align:center;
+    font-size:3rem;
+    color:#ff5a7b;
+    font-family:'Dancing Script',cursive;
+    margin-bottom:50px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.text{
+    padding:20px;
+    text-align:center;
+}
+
+.message{
+    padding:80px 20px;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+    text-align:center;
+}
+
+.message-box{
+    max-width:800px;
+    margin:auto;
+    background:rgba(255,255,255,0.1);
+    padding:50px;
+    border-radius:30px;
+    backdrop-filter:blur(10px);
+}
+
+.message h2{
+    font-family:'Dancing Script',cursive;
+    font-size:3rem;
+    margin-bottom:30px;
+}
+
+.footer{
+    background:#ff4b6e;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:768px){
+    .title{
+        font-size:2.5rem;
+    }
+
+    .heading{
+        font-size:2rem;
+    }
+
+    .card img{
+        height:280px;
+    }
+}
+#countdown{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+    margin-top:20px;
+
+    display:inline-block;
+    padding:15px 25px;
+    border-radius:15px;
+    background:rgba(255,255,255,0.2);
+    border:2px solid rgba(255,255,255,0.4);
+    backdrop-filter:blur(10px);
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+.cake{
+    font-size:80px;
+    margin-top:20px;
+    animation:bounce 2s infinite;
+}
+.heart{
+    position:fixed;
+    bottom:-20px;
+    font-size:25px;
+    animation:floatHeart 5s linear forwards;
+    pointer-events:none;
+    z-index:999;
+}
+
+@keyframes floatHeart{
+    0%{
+        transform:translateY(0);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-100vh);
+        opacity:0;
+    }
+}
+
+@keyframes bounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+}
+</style>
+
+
+
+</head>
+
+<body>
+
+<div id="loader">
+    <div class="loader-content">
+        <div class="spinner">💖</div>
+        <h2>Loading Surprise...</h2>
+        <p>Preparing something special for Arcyn Rai 🎁</p>
+    </div>
+</div>
+
+<div class="particles" id="particles"></div>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1 class="title">Happy Birthday Arcyn Rai 💕</h1>
+
+        <p class="subtitle">Today is all about celebrating you ❤️</p>
+
+<div id="countdown"></div>
+
+<div class="cake">🎂</div>
+        
+<button class="btn" onclick="startCelebration()">
+    Start Celebration 🎉
+</button>
+
+    </div>
+
+</section>
+
+<section class="gallery">
+
+    <h2 class="heading">Your Beautiful Memories</h2>
+
+    <div class="grid">
+
+<div class="card">
+
+    <img src="photo1.jpg" alt="Arcyn Memory 1">
+    <div class="text">
+        💖 Beautiful Moment
+        <p>A wonderful memory captured on a special day. ✨</p>
+    </div>
+</div>
+
+<div class="scroll-more">
+    <button class="scroll-btn" onclick="scrollToGallery()">
+        ⬇️ Scroll More
+    </button>
+</div>
+
+<div class="card">
+    <img src="photo2.jpg" alt="Arcyn Memory 2">
+    <div class="text">
+        💕 Sweet Memory
+        <p>Every picture tells a story worth remembering. </p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="photo3.jpg" alt="Arcyn Memory 3">
+    <div class="text">
+        ❤️ Happy moment 
+        <p>Filled with smiles, laughter, and good memories. 😊</p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="photo4.jpg" alt="Arcyn Memory 4">
+    <div class="text">
+        🌹 Precious Memory
+        <p>A moment that will always be remembered</p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="photo5.jpg" alt="Arcyn Memory 5">
+    <div class="text">
+        💞 Lovely Moment
+        <p>Celebrating happiness and friendship together. 🎉</p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="photo6.jpg" alt="Arcyn Memory 6">
+
+
+            <div class="text">
+                ❤️ Love Moment
+                <p>Forever &amp; Always.</p>
+            </div>
+        </div>
+
+<div class="scroll-more">
+    <button class="scroll-btn" onclick="scrollToMessage()">
+        ⬇️ Read Birthday Note 💌
+    </button>
+</div>
+
+    </div>
+
+</section>
+
+<section class="message">
+
+    <div class="message-box">
+
+        <h2>A Special Message for Arcyn 💌</h2>
+
+
+
+<p>
+Dear Arcyn Rai 💖🌸,
+
+<br><br>
+
+🎉🎂 Happy Birthday to You! 🎂🎉
+
+<br><br>
+
+On this very special day, I want to wish you endless happiness, success, good health, and lots of beautiful memories! 🌟✨ May your day be filled with laughter 😄, love 💕, surprises 🎁, delicious cake 🎂, and everything that makes you smile 😊.
+
+<br><br>
+
+You are such a kind, sweet, and wonderful person 🌷💫. Your smile can brighten anyone's day ☀️😊, and your positive energy makes people feel happy around you 💖.
+
+<br><br>
+
+May this new year of your life bring you success in everything you do 📚🏆, unforgettable adventures 🌍✈️, and countless moments of joy 🎊🎈. Keep shining like the star you are ⭐💝.
+
+<br><br>
+
+Thank you for being such an amazing person 🌹. I hope all your dreams come true 🌠 and that this year becomes one of the best years of your life! 🎉🥳
+
+<br><br>
+
+🎂🎈 Once Again Happy Birthday, Arcyn Rai! 🎈🎂
+
+<br><br>
+
+With lots of best wishes, respect, and smiles 💖🌸✨,
+
+<br><br>
+
+Vivek Gupta 😊❤️
+</p>
+
+    </div>
+
+</section>
+
+<div class="scroll-more">
+    <button class="scroll-btn" onclick="scrollToMirror()">
+        ⬇️ Birthday Girl 👑
+    </button>
+</div>
+
+<section class="mirror-section">
+
+    <h2 class="heading">👑 Birthday Girl 👑</h2>
+
+    <video id="mirror" autoplay playsinline></video>
+
+    <br><br>
+
+    <button class="btn" onclick="openMirror()">
+        🪞 Reveal the Most Beautiful Girl 💖
+    </button>
+
+</section>
+
+<div class="footer">
+    © 2026 Made with ❤️ for Arcyn Rai
+</div>
+
+<script>
+
+const emojis = ["❤️","💕","💖","💗","✨","🌸","🎈"];
+
+for(let i = 0; i < 30; i++){
+
+    const p = document.createElement("div");
+
+    p.className = "particle";
+    p.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+
+    p.style.left = Math.random() * 100 + "%";
+    p.style.animationDuration = (4 + Math.random() * 6) + "s";
+
+    document.getElementById("particles").appendChild(p);
+}
+
+function startCelebration() {
+
+    document.querySelector('.gallery').scrollIntoView({
+        behavior: 'smooth'
+    });
+
+    document.getElementById('bgMusic').play();
+
+confetti({
+    particleCount: 150,
+    spread: 90,
+    origin: { y: 0.6 }
+});
+
+    // 100 hearts ek saath
+    for(let i = 0; i < 100; i++){
+        setTimeout(() => {
+            createHeart();
+        }, i * 50);
+    }
+}
+
+function updateLifeTimer() {
+
+    const startDate = new Date("2009-11-05T00:00:00");
+    const now = new Date();
+
+    const passed = now - startDate;
+
+    const days = Math.floor(passed / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((passed / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((passed / (1000 * 60)) % 60);
+    const seconds = Math.floor((passed / 1000) % 60);
+
+    document.getElementById("countdown").innerHTML =
+        `🎂 ${days} Days ${hours} Hours ${minutes} Minutes ${seconds} Seconds`;
+}
+
+updateLifeTimer();
+setInterval(updateLifeTimer, 1000)
+function createHeart(){
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 5000);
+}
+
+setInterval(createHeart, 500);
+
+window.addEventListener("load", () => {
+    setTimeout(() => {
+        document.getElementById("loader").classList.add("loader-hide");
+    }, 3000);
+});
+
+async function openMirror() {
+    try {
+        const stream = await navigator.mediaDevices.getUserMedia({
+            video: {
+                facingMode: "user"
+            },
+            audio: false
+        });
+
+        document.getElementById("mirror").srcObject = stream;
+    } catch (err) {
+        alert("Please allow camera permission.");
+    }
+}
+
+function scrollToGallery() {
+    window.scrollBy({
+        top: 500,
+        behavior: "smooth"
+    });
+}
+
+
+function scrollToMessage() {
+    document.querySelector(".message").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function scrollToMirror() {
+    document.querySelector(".mirror-section").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+</script>
+
+<audio id="bgMusic" loop>
+    <source src="birthday-song.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
