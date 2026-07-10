@@ -12,6 +12,8 @@
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
 
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
 <style>
 
 .scroll-more{
@@ -373,51 +375,82 @@ body{
 </div>
 
 <div class="scroll-more">
-    <button class="scroll-btn" onclick="scrollToGallery()">
+    <button class="scroll-btn" onclick="scrollToSection('photo2')">
         ⬇️ Scroll More
     </button>
 </div>
 
-<div class="card">
+<div class="card" id="photo2">
     <img src="photo2.jpg" alt="Arcyn Memory 2">
+
+<div class="scroll-more">
+    <button class="scroll-btn" onclick="scrollToSection('photo3')">
+        ⬇️ Scroll More
+    </button>
+</div>
+
     <div class="text">
         💕 Sweet Memory
         <p>Every picture tells a story worth remembering. </p>
     </div>
 </div>
 
-<div class="card">
+<div class="card" id="photo3">
+
     <img src="photo3.jpg" alt="Arcyn Memory 3">
+    
+    <div class="scroll-more">
+    <button class="scroll-btn" onclick="scrollToSection('photo4')">
+        ⬇️ Scroll More
+    </button>
+</div>
+    
     <div class="text">
         ❤️ Happy moment 
         <p>Filled with smiles, laughter, and good memories. 😊</p>
     </div>
 </div>
 
-<div class="card">
+<div class="card" id="photo4">
     <img src="photo4.jpg" alt="Arcyn Memory 4">
+    
+    <div class="scroll-more">
+    <button class="scroll-btn" onclick="scrollToSection('photo5')">
+        ⬇️ Scroll More
+    </button>
+</div>
+    
     <div class="text">
         🌹 Precious Memory
         <p>A moment that will always be remembered</p>
     </div>
 </div>
 
-<div class="card">
+<div class="card" id="photo5">
     <img src="photo5.jpg" alt="Arcyn Memory 5">
+    
+    <div class="scroll-more">
+    <button class="scroll-btn" onclick="scrollToSection('photo6')">
+        ⬇️ Scroll More
+    </button>
+</div>
+    
     <div class="text">
         💞 Lovely Moment
         <p>Celebrating happiness and friendship together. 🎉</p>
     </div>
 </div>
 
-<div class="card">
+<div class="card" id="photo6">
+
     <img src="photo6.jpg" alt="Arcyn Memory 6">
+    
 
 
             <div class="text">
-                ❤️ Love Moment
-                <p>Forever &amp; Always.</p>
-            </div>
+    ❤️ Amazing Memory
+    <p>Wishing you happiness and success always. 🎉</p>
+</div>
         </div>
 
 <div class="scroll-more">
@@ -574,7 +607,7 @@ function createHeart(){
     }, 5000);
 }
 
-setInterval(createHeart, 500);
+setInterval(createHeart, 2000);
 
 window.addEventListener("load", () => {
     setTimeout(() => {
@@ -613,6 +646,15 @@ function scrollToMessage() {
 
 function scrollToMirror() {
     document.querySelector(".mirror-section").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function scrollToSection(id){
+    const element = document.getElementById(id);
+
+    window.scrollTo({
+        top: element.offsetTop - 120,
         behavior: "smooth"
     });
 }
